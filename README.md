@@ -1,4 +1,4 @@
-# 🎥 AI Tutorial to Project Studio
+# 🎥 ProjectVerse
 
 Transform technical YouTube tutorials into structured learning content and hands-on software project ideas using **LangChain**, **Mistral AI**, **ChromaDB**, and **Streamlit**.
 
@@ -71,9 +71,9 @@ AI-Tutorial-to-Project-Studio/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/AI-Tutorial-to-Project-Studio.git
+git clone https://github.com/Akshaykompally/ProjectVerse.git
 
-cd AI-Tutorial-to-Project-Studio
+cd ProjectVerse
 ```
 
 ---
